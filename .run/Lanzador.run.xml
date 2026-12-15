@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Lanzador" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="cl.duoc.quebradaverde.Lanzador" />
+    <module name="QuebradaVerde" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
