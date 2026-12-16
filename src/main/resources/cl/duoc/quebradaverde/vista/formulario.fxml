@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="cl.duoc.quebradaverde.controlador.FormularioController"
+      styleClass="raiz, formulario" spacing="12" prefWidth="560">
+    <padding><Insets top="16" right="20" bottom="16" left="20"/></padding>
+
+    <Label fx:id="lblTitulo" text="Registrar actividad" styleClass="titulo-formulario"/>
+
+    <GridPane hgap="10" vgap="10">
+        <columnConstraints>
+            <ColumnConstraints minWidth="150"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="Codigo *" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCodigo" promptText="AMB-0001" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Descripcion *" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextArea fx:id="txtDescripcion" prefRowCount="2" wrapText="true" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Fecha de registro" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Label fx:id="lblFecha" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Participantes (1-40) *" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtParticipantes" promptText="Ej: 20" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Duracion (1-6 horas) *" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtDuracion" promptText="Ej: 2" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Establecimiento *" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <HBox spacing="6" GridPane.rowIndex="5" GridPane.columnIndex="1">
+            <ComboBox fx:id="cmbEstablecimiento" promptText="Seleccione..." maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+            <Button text="+ Nuevo" onAction="#onNuevoEstablecimiento"/>
+        </HBox>
+
+        <Label text="Estado" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbEstado" maxWidth="Infinity" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <Label text="Tipo *" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbTipo" promptText="Seleccione el tipo..." maxWidth="Infinity" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="12">
+        <VBox fx:id="panelVisita" spacing="8" styleClass="panel-tipo" HBox.hgrow="ALWAYS">
+            <Label text="Visita guiada" styleClass="panel-titulo"/>
+            <Label text="Dificultad *"/>
+            <ComboBox fx:id="cmbDificultad" promptText="Baja / Media / Alta" maxWidth="Infinity"/>
+            <Label text="Longitud del sendero (1-5 km) *"/>
+            <TextField fx:id="txtLongitud" promptText="Ej: 2.5"/>
+        </VBox>
+        <VBox fx:id="panelTaller" spacing="8" styleClass="panel-tipo" HBox.hgrow="ALWAYS">
+            <Label text="Taller" styleClass="panel-titulo"/>
+            <Label text="Tema *"/>
+            <ComboBox fx:id="cmbTema" promptText="Semillas / Compostaje / Agua" maxWidth="Infinity"/>
+            <Label text="Kit de materiales *"/>
+            <ComboBox fx:id="cmbKit" promptText="Basico / Completo" maxWidth="Infinity"/>
+        </VBox>
+    </HBox>
+
+    <Label fx:id="lblError" styleClass="error" wrapText="true" maxWidth="Infinity"/>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#onCancelar" cancelButton="true"/>
+        <Button text="Guardar" onAction="#onGuardar" styleClass="boton-primario" defaultButton="true"/>
+    </HBox>
+</VBox>

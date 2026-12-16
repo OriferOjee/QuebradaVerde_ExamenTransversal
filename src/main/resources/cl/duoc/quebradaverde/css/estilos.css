@@ -1,0 +1,131 @@
+.root {
+    -verde-bosque: #2e5e3a;
+    -verde-hoja:   #4f8a4b;
+    -verde-claro:  #e8f1e4;
+    -tierra:       #8a6a45;
+    -fondo:        #f6f8f2;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: -fondo;
+}
+
+.encabezado {
+    -fx-background-color: linear-gradient(to right, -verde-bosque, -verde-hoja);
+    -fx-padding: 16 20 14 20;
+}
+.titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+.subtitulo {
+    -fx-text-fill: #dcebd6;
+}
+.barra {
+    -fx-padding: 12 16 12 16;
+    -fx-alignment: center-left;
+}
+
+.button {
+    -fx-background-color: white;
+    -fx-border-color: #b9c9b3;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: -verde-bosque;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: -verde-claro;
+}
+.boton-primario {
+    -fx-background-color: -verde-hoja;
+    -fx-border-color: -verde-bosque;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.boton-primario:hover {
+    -fx-background-color: -verde-bosque;
+}
+.boton-peligro {
+    -fx-text-fill: #a33b2b;
+    -fx-border-color: #d9a79f;
+}
+
+.text-field, .text-area, .combo-box {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+.text-field:focused, .text-area:focused, .combo-box:focused {
+    -fx-border-color: -verde-hoja;
+}
+.campo-bloqueado {
+    -fx-background-color: #e3e6df;
+    -fx-text-fill: #555555;
+}
+
+.tabla .column-header {
+    -fx-background-color: -verde-claro;
+}
+.tabla .column-header .label {
+    -fx-text-fill: -verde-bosque;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell.fila-registrado { -fx-background-color: #ffffff; }
+.table-row-cell.fila-en_proceso { -fx-background-color: #fff4d6; }
+.table-row-cell.fila-listo      { -fx-background-color: #dff0d8; }
+.table-row-cell.fila-cerrado    { -fx-background-color: #e4e4e4; }
+.table-row-cell.fila-cerrado .text { -fx-fill: #777777; -fx-strikethrough: false; }
+.table-row-cell.fila-cerrado .table-cell { -fx-font-style: italic; }
+
+.table-row-cell:selected {
+    -fx-background-color: -verde-hoja;
+}
+.table-row-cell:selected .text {
+    -fx-fill: white;
+}
+
+.indicador {
+    -fx-background-color: white;
+    -fx-border-color: #cfdcc9;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16 8 16;
+    -fx-min-width: 200;
+}
+.indicador-titulo {
+    -fx-text-fill: -tierra;
+    -fx-font-size: 11px;
+}
+.indicador-valor {
+    -fx-text-fill: -verde-bosque;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+.mensaje {
+    -fx-text-fill: -verde-bosque;
+}
+
+.titulo-formulario {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -verde-bosque;
+}
+.panel-tipo {
+    -fx-background-color: white;
+    -fx-border-color: #cfdcc9;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+}
+.panel-tipo:disabled {
+    -fx-opacity: 0.45;
+}
+.panel-titulo {
+    -fx-font-weight: bold;
+    -fx-text-fill: -tierra;
+}
+.error {
+    -fx-text-fill: #b3261e;
+    -fx-font-weight: bold;
+}
